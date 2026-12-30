@@ -37,6 +37,7 @@ Verified platforms for buying, selling, and cashing out CS2 skins.
 
 ## Fee Comparisons & Calculators
 
+- **[cs2.sh](https://cs2.sh/arbitrage)** - CS2 skin price comparison and arbitrage across BUFF, Youpin, CSFloat & Steam, net of fees.
 - **[CS2 Marketplace Fees Compared (2027)](https://cs2websites.com/guides/cs2-marketplace-fees)** - Transparent breakdown of selling fees, buyer cuts, and withdrawal costs across major third-party platforms compared to the Steam Community Market's 15% cut.
 - **[CS2 Trade Directory & Reviews](https://cs2websites.com/sites)** - Comprehensive index comparing game modes, deposit methods, verified payout speeds, and trust scores.
 
