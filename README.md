@@ -32,6 +32,7 @@ Verified platforms for buying, selling, and cashing out CS2 skins.
 - **[Skinport](https://cs2websites.com/review/skinport)** - German-based bot marketplace offering automated item storage, 0% buyer fees, and fee-free SEPA / bank cashouts.
 - **[SkinSell](https://cs2websites.com/review/skinsell)** - Instant bot buyout and skin sales platform supporting automated trade offers, BLIK, PayPal, and low-minimum USDT payouts.
 - **[Tradeit.gg](https://cs2websites.com/review/tradeit)** - Automated multi-game bot trading platform with instant item swaps and inventory liquidation.
+- **[Dupe](https://dupe.fi)** - CS2 and S&box marketplace with 0% buyer fees, a 1.5% seller fee, bank and crypto cashouts, and a public [trading API](https://dupe.fi/api).
 
 ---
 
