@@ -48,6 +48,8 @@ Verified platforms for buying, selling, and cashing out CS2 skins.
 
 - **[CS2 Skin Wear & Float Values Explained](https://cs2websites.com/guides/cs2-skin-wear-floats)** - Reference guide detailing wear thresholds from Factory New (0.00–0.07) to Battle-Scarred (0.45–1.00) and how float values affect skin patterns.
 
+- **[CS2Brief Skin Market](https://cs2brief.org/skin-market)** - Search CS2 finishes, compare marketplace prices, check wear ranges and follow daily sales trends and weekly market reports.
+
 ---
 
 ## Community Rewards & Daily Cases
